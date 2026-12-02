@@ -3,7 +3,7 @@ class Solution {
          int left = 0;
         int right = s.length() - 1;
 
-        while (left < right) {
+        while (right - left >0) {
             while (left < right && !Character.isLetterOrDigit(s.charAt(left))) {
                 left++;
             }
