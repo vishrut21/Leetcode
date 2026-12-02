@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3471-find-the-largest-almost-missing-integer](https://github.com/vishrut21/Leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3731-find-missing-elements](https://github.com/vishrut21/Leetcode/tree/master/3731-find-missing-elements) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/vishrut21/Leetcode/tree/master/3739-count-subarrays-with-majority-element-ii) |
+| [3816-lexicographically-smallest-string-after-deleting-duplicate-characters](https://github.com/vishrut21/Leetcode/tree/master/3816-lexicographically-smallest-string-after-deleting-duplicate-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2560-house-robber-iv](https://github.com/vishrut21/Leetcode/tree/master/2560-house-robber-iv) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vishrut21/Leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3106-lexicographically-smallest-string-after-operations-with-constraint](https://github.com/vishrut21/Leetcode/tree/master/3106-lexicographically-smallest-string-after-operations-with-constraint) |
+| [3816-lexicographically-smallest-string-after-deleting-duplicate-characters](https://github.com/vishrut21/Leetcode/tree/master/3816-lexicographically-smallest-string-after-deleting-duplicate-characters) |
 ## Sorting
 |  |
 | ------- |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vishrut21/Leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3106-lexicographically-smallest-string-after-operations-with-constraint](https://github.com/vishrut21/Leetcode/tree/master/3106-lexicographically-smallest-string-after-operations-with-constraint) |
 | [3498-reverse-degree-of-a-string](https://github.com/vishrut21/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3816-lexicographically-smallest-string-after-deleting-duplicate-characters](https://github.com/vishrut21/Leetcode/tree/master/3816-lexicographically-smallest-string-after-deleting-duplicate-characters) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/vishrut21/Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Sliding Window
 |  |
@@ -385,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/vishrut21/Leetcode/tree/master/0143-reorder-list) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vishrut21/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2751-robot-collisions](https://github.com/vishrut21/Leetcode/tree/master/2751-robot-collisions) |
+| [3816-lexicographically-smallest-string-after-deleting-duplicate-characters](https://github.com/vishrut21/Leetcode/tree/master/3816-lexicographically-smallest-string-after-deleting-duplicate-characters) |
 ## Quicksort
 |  |
 | ------- |
@@ -400,4 +404,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/vishrut21/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/vishrut21/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/vishrut21/Leetcode/tree/master/0085-maximal-rectangle) |
+| [3816-lexicographically-smallest-string-after-deleting-duplicate-characters](https://github.com/vishrut21/Leetcode/tree/master/3816-lexicographically-smallest-string-after-deleting-duplicate-characters) |
 <!---LeetCode Topics End-->
