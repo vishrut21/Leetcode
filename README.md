@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/vishrut21/Leetcode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vishrut21/Leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3106-lexicographically-smallest-string-after-operations-with-constraint](https://github.com/vishrut21/Leetcode/tree/master/3106-lexicographically-smallest-string-after-operations-with-constraint) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/vishrut21/Leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3498-reverse-degree-of-a-string](https://github.com/vishrut21/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3816-lexicographically-smallest-string-after-deleting-duplicate-characters](https://github.com/vishrut21/Leetcode/tree/master/3816-lexicographically-smallest-string-after-deleting-duplicate-characters) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/vishrut21/Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -365,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/vishrut21/Leetcode/tree/master/0078-subsets) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/vishrut21/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/vishrut21/Leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Interactive
 |  |
 | ------- |
@@ -390,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/vishrut21/Leetcode/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/vishrut21/Leetcode/tree/master/0078-subsets) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/vishrut21/Leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bracket Sequences
 |  |
 | ------- |
